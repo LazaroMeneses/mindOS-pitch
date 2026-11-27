@@ -1,6 +1,7 @@
 import React from 'react';
-import { ArrowDown, ArrowRight, Compass, FolderKanban, Zap } from 'lucide-react';
-import { HERO_PILLARS } from '../../data/mindosData';
+import { ArrowDown, ArrowRight } from 'lucide-react';
+import heroBgDesktop from '../../assets/hero-bg.jpg';
+import heroBgMobile from '../../assets/hero-bg-mobile.jpg';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
 import { Container } from '../ui/Container';
@@ -9,19 +10,50 @@ interface HeroProps {
   onOpenAccess: () => void;
 }
 
-const PILLAR_ICONS = [Zap, FolderKanban, Compass] as const;
-
 export const Hero: React.FC<HeroProps> = ({ onOpenAccess }) => {
   return (
     <section
       id="inicio"
       aria-labelledby="hero-heading"
-      className="hero-ambient relative pt-16 pb-20 sm:pt-24 sm:pb-28 lg:pt-28 lg:pb-32"
+      className="relative isolate flex min-h-[82vh] items-center overflow-hidden py-28 sm:min-h-[76vh] sm:py-32 lg:py-40"
     >
+      {/* Responsive animated background artwork & seamless canvas blends */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 overflow-hidden select-none"
+      >
+        <picture className="block h-full w-full">
+          <source media="(min-width: 768px)" srcSet={heroBgDesktop} />
+          <img
+            src={heroBgMobile}
+            alt=""
+            fetchPriority="high"
+            decoding="async"
+            className="animate-hero-bg h-full w-full object-cover object-center opacity-92"
+          />
+        </picture>
+        {/* Soft center veil to guarantee crisp contrast across all viewports */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(56% 52% at 50% 48%, rgba(247, 247, 244, 0.72) 0%, rgba(247, 247, 244, 0.2) 72%, rgba(247, 247, 244, 0) 100%)',
+          }}
+        />
+        {/* Seamless top blend with navbar */}
+        <div className="absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-canvas/85 via-canvas/30 to-transparent md:h-24" />
+        {/* Seamless bottom fade into page canvas */}
+        <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-canvas via-canvas/70 to-transparent md:h-36" />
+      </div>
+
       <Container>
         <div className="mx-auto max-w-[780px] text-center">
           <div className="animate-fade-up flex justify-center">
-            <Badge tone="sage" dot>
+            <Badge
+              tone="sage"
+              dot
+              className="bg-sage-soft/90 backdrop-blur-sm"
+            >
               Acceso anticipado · En desarrollo activo
             </Badge>
           </div>
@@ -34,7 +66,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenAccess }) => {
             <span className="text-sage-dark">pensar mejor.</span>
           </h1>
 
-          <p className="animate-fade-up-delay-2 mx-auto mt-6 max-w-[600px] text-pretty text-[17px] leading-[1.64] text-muted sm:text-[19px]">
+          <p className="animate-fade-up-delay-2 mx-auto mt-6 max-w-[600px] text-pretty text-[17px] leading-[1.64] text-ink/70 sm:text-[19px]">
             MindOS es un segundo cerebro digital impulsado por inteligencia
             artificial para capturar ideas sin fricción, conectar aprendizajes y
             recuperar lo importante justo cuando lo necesitas.
@@ -48,7 +80,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenAccess }) => {
                 aria-hidden="true"
               />
             </Button>
-            <Button size="lg" variant="secondary" asLinkHref="#como-funciona">
+            <Button
+              size="lg"
+              variant="secondary"
+              asLinkHref="#como-funciona"
+              className="bg-surface/90 backdrop-blur-sm"
+            >
               Ver cómo funciona
               <ArrowDown
                 className="h-3.5 w-3.5 text-sage-dark transition-transform duration-200 group-hover:translate-y-0.5"
@@ -60,33 +97,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenAccess }) => {
           <p className="animate-fade-up-delay-2 mt-6 text-[13px] tracking-[-0.005em] text-muted">
             Sin carpetas infinitas · Interfaz serena · Diseñado para trabajo profundo
           </p>
-        </div>
-
-        {/* Architectural Pillars Bar */}
-        <div className="animate-fade-up-delay-3 mx-auto mt-16 max-w-[960px] sm:mt-20">
-          <div className="grid grid-cols-1 divide-y divide-hairline overflow-hidden rounded-2xl border border-hairline bg-surface shadow-[var(--shadow-subtle)] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-            {HERO_PILLARS.map((pillar, index) => {
-              const Icon = PILLAR_ICONS[index];
-              return (
-                <div
-                  key={pillar.title}
-                  className="flex items-start gap-3.5 p-5 sm:p-6"
-                >
-                  <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sage-soft text-sage-dark">
-                    <Icon className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                  <div className="text-left">
-                    <h2 className="text-[14.5px] font-semibold tracking-[-0.015em] text-ink">
-                      {pillar.title}
-                    </h2>
-                    <p className="mt-1 text-[13.5px] leading-[1.55] text-muted">
-                      {pillar.description}
-                    </p>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
         </div>
       </Container>
     </section>

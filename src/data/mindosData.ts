@@ -36,21 +36,6 @@ export const NAV_LINKS = [
   { label: 'Cómo funciona', href: '#como-funciona' },
 ] as const;
 
-export const HERO_PILLARS = [
-  {
-    title: 'Captura sin fricción',
-    description: 'Guarda ideas, citas y notas de reunión en segundos.',
-  },
-  {
-    title: 'Estructura flexible',
-    description: 'Colecciones y vínculos en lugar de carpetas rígidas.',
-  },
-  {
-    title: 'Memoria con contexto',
-    description: 'Recupera aprendizajes relevantes al tomar decisiones.',
-  },
-] as const;
-
 export const PROBLEM_ITEMS: ProblemItem[] = [
   {
     id: 'dispersa',

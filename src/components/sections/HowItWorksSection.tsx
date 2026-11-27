@@ -36,7 +36,7 @@ export const HowItWorksSection: React.FC = () => {
             className="pointer-events-none absolute top-11 right-[16%] left-[16%] hidden h-px bg-hairline md:block"
           />
 
-          <ol className="grid grid-cols-1 gap-5 md:grid-cols-3">
+          <ol className="grid grid-cols-1 gap-5 md:grid-cols-3 lg:gap-6">
             {HOW_IT_WORKS_STEPS.map((step, idx) => (
               <Reveal key={step.number} delayMs={idx * 80}>
                 <li className="relative flex h-full flex-col justify-between rounded-2xl border border-hairline bg-surface p-6 shadow-[var(--shadow-subtle)] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-sage/45 hover:shadow-[var(--shadow-elevated)] sm:p-7">

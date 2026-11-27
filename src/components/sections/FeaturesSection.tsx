@@ -173,7 +173,7 @@ export const FeaturesSection: React.FC = () => {
           />
         </Reveal>
 
-        <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-6">
+        <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-6 lg:gap-6">
           {FEATURE_ITEMS.map((feature, idx) => (
             <Reveal
               key={feature.id}

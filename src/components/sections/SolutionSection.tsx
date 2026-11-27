@@ -39,7 +39,7 @@ export const SolutionSection: React.FC = () => {
       className="border-t border-hairline py-24 sm:py-32"
     >
       <Container>
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-6">
             <SectionHeader
               headingId="solution-heading"

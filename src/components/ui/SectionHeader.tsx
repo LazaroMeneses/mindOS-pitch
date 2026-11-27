@@ -22,7 +22,7 @@ export const SectionHeader: React.FC<SectionHeaderProps> = ({
   return (
     <div
       className={`${
-        isCenter ? 'mx-auto max-w-[660px] text-center' : 'max-w-[620px]'
+        isCenter ? 'mx-auto max-w-[760px] text-center' : 'max-w-[740px]'
       } ${className}`}
     >
       <p

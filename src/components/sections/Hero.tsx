@@ -2,7 +2,6 @@ import React from 'react';
 import { ArrowDown, ArrowRight } from 'lucide-react';
 import heroBgDesktop from '../../assets/hero-bg.jpg';
 import heroBgMobile from '../../assets/hero-bg-mobile.jpg';
-import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
 import { Container } from '../ui/Container';
 
@@ -47,26 +46,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenAccess }) => {
       </div>
 
       <Container>
-        <div className="mx-auto max-w-[780px] text-center">
-          <div className="animate-fade-up flex justify-center">
-            <Badge
-              tone="sage"
-              dot
-              className="bg-sage-soft/90 backdrop-blur-sm"
-            >
-              Acceso anticipado · En desarrollo activo
-            </Badge>
-          </div>
-
+        <div className="mx-auto max-w-[920px] text-center">
           <h1
             id="hero-heading"
-            className="animate-fade-up-delay-1 mt-7 text-balance text-[40px] font-semibold leading-[1.04] tracking-[-0.04em] text-ink sm:text-[56px] lg:text-[66px]"
+            className="animate-fade-up text-balance text-[40px] font-semibold leading-[1.04] tracking-[-0.04em] text-ink sm:text-[58px] lg:text-[70px]"
           >
             Tu conocimiento personal, ordenado para{' '}
             <span className="text-sage-dark">pensar mejor.</span>
           </h1>
 
-          <p className="animate-fade-up-delay-2 mx-auto mt-6 max-w-[600px] text-pretty text-[17px] leading-[1.64] text-ink/70 sm:text-[19px]">
+          <p className="animate-fade-up-delay-2 mx-auto mt-6 max-w-[660px] text-pretty text-[17px] leading-[1.64] text-ink/70 sm:text-[19px]">
             MindOS es un segundo cerebro digital impulsado por inteligencia
             artificial para capturar ideas sin fricción, conectar aprendizajes y
             recuperar lo importante justo cuando lo necesitas.

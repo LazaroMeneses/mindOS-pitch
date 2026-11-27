@@ -33,7 +33,7 @@ export const FinalCtaSection: React.FC = () => {
     >
       <Container>
         <Reveal>
-          <div className="cta-ambient overflow-hidden rounded-3xl border border-hairline bg-surface px-6 py-14 text-center shadow-[var(--shadow-elevated)] sm:px-12 sm:py-20">
+          <div className="cta-ambient overflow-hidden rounded-3xl border border-hairline bg-surface px-6 py-14 text-center shadow-[var(--shadow-elevated)] sm:px-14 sm:py-20 lg:px-20">
             <div className="flex flex-col items-center gap-4">
               <MindOSLogo variant="stacked" tone="sage" size="sm" />
               <Badge tone="sage" dot>
@@ -43,12 +43,12 @@ export const FinalCtaSection: React.FC = () => {
 
             <h2
               id="cta-heading"
-              className="mx-auto mt-6 max-w-[620px] text-balance text-[30px] font-semibold leading-[1.12] tracking-[-0.035em] text-ink sm:text-[42px]"
+              className="mx-auto mt-6 max-w-[720px] text-balance text-[30px] font-semibold leading-[1.12] tracking-[-0.035em] text-ink sm:text-[42px]"
             >
               Empieza a construir tu segundo cerebro con calma.
             </h2>
 
-            <p className="mx-auto mt-4 max-w-[520px] text-pretty text-[16px] leading-[1.64] text-muted sm:text-[17.5px]">
+            <p className="mx-auto mt-4 max-w-[600px] text-pretty text-[16px] leading-[1.64] text-muted sm:text-[17.5px]">
               MindOS está en desarrollo activo. Únete a la lista de acceso
               anticipado para probar las primeras versiones privadas y compartir
               tu feedback.
@@ -58,7 +58,7 @@ export const FinalCtaSection: React.FC = () => {
               <div
                 role="status"
                 aria-live="polite"
-                className="mx-auto mt-9 max-w-[470px] rounded-2xl border border-sage/30 bg-sage-soft/55 px-5 py-4 text-left"
+                className="mx-auto mt-9 max-w-[520px] rounded-2xl border border-sage/30 bg-sage-soft/55 px-5 py-4 text-left"
               >
                 <div className="flex items-start gap-3">
                   <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sage text-white">
@@ -83,7 +83,7 @@ export const FinalCtaSection: React.FC = () => {
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="mx-auto mt-9 max-w-[480px]"
+                className="mx-auto mt-9 max-w-[540px]"
               >
                 <div className="flex flex-col gap-2 rounded-2xl border border-hairline bg-canvas/85 p-1.5 transition-colors focus-within:border-sage-dark focus-within:bg-surface sm:flex-row sm:items-center">
                   <label htmlFor="cta-email" className="sr-only">
